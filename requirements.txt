@@ -1,0 +1,14 @@
+pandas
+numpy
+beautifulsoup4
+langchain
+langchain-community
+langchain-huggingface
+chromadb
+sentence-transformers
+groq
+python-dotenv
+uvicorn
+fastapi
+python-multipart
+cohere
