@@ -9,7 +9,9 @@ from app.utils.prompt import SYSTEM_PROMPT
 from app.services.reranker import (
     rerank_documents
 )
-
+from app.utils.download_vectorstore import (
+    download_vectorstore
+)
 from src.config import (
     CHROMA_PATH,
     EMBEDDING_MODEL
@@ -29,6 +31,8 @@ embeddings = HuggingFaceEmbeddings(
         "normalize_embeddings": True
     }
 )
+
+download_vectorstore()
 
 db = Chroma(
     persist_directory=CHROMA_PATH,
