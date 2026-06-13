@@ -16,28 +16,7 @@ Develop a Python Programming Q&A Assistant capable of answering Python-related q
 
 ## Architecture
 
-User Question
-
-↓
-
-FastAPI API
-
-↓
-
-ChromaDB Vector Store
-
-↓
-
-Cohere Reranker
-
-↓
-
-Groq Llama 3.3 70B
-
-↓
-
-Grounded Answer
-
+![Architecture Diagram](rag_architecture.png)
 ---
 
 ## Technology Stack
